@@ -1,0 +1,14 @@
+{
+  "name": "@cbc/bookmark-necromancy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Finds what's dead, what's duplicated, and what you were trying to learn in 2019. Reads bookmarks; never changes them.",
+  "scripts": {
+    "build": "node ../tools/build.mjs"
+  },
+  "dependencies": {
+    "@cbc/core": "file:../00-claude-browser-core"
+  },
+  "_depsReason": "@cbc/core is a vendored in-repo copy of the shared package (00-claude-browser-core), not a third-party dependency. It is inlined at build time by tools/build.mjs — MV3 forbids remotely hosted code and Chrome resolves neither bare specifiers nor node_modules at runtime. Zero third-party code enters the packaged extension. See TRUST-SPEC B5."
+}

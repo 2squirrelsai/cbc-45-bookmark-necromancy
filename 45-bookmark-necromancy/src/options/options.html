@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Necromancy — Options</title>
+<link rel="stylesheet" href="../report/report.css"></head>
+<body>
+  <h1>Bookmark Necromancy</h1>
+  <h2>About that permission</h2>
+  <p style="color:var(--ink2)">Chrome only offers one bookmarks permission and it's
+     called "read and change". <strong>This extension never changes anything.</strong>
+     It has no code that can — any cleanup is a file you import yourself.</p>
+  <h2>Your bookmarks are private</h2>
+  <p style="color:var(--ink2)">A bookmark folder is one of the most revealing things
+     you own. Analysis runs on this computer. If you turn on topic naming, only
+     <em>titles</em> are sent — never URLs, never folder names, never the tree.</p>
+  <h2>Checking for dead links</h2>
+  <label><input type="checkbox" id="liveness"> Visit saved URLs to see which still work</label>
+  <p class="hint">Off by default. Turning it on means requesting those pages.</p>
+  <script type="module" src="options.js"></script>
+</body></html>

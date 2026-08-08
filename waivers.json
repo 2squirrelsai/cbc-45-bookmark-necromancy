@@ -1,0 +1,6 @@
+{
+  "_doc": "Per-app permission escalations beyond the base allowlist. Every entry needs a one-sentence justification that would survive Chrome Web Store review against the app's single-purpose declaration.",
+  "45-bookmark-necromancy": {
+    "bookmarks": "Reading the bookmark tree IS the product's single purpose. Warning shown: \"Read and change your bookmarks.\" The extension NEVER calls a write API — enforced by verify.mjs check 14 — and the store listing states this plainly."
+  }
+}

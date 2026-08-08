@@ -1,0 +1,12 @@
+{
+  "_doc": "Deliberately PARTIAL. Catches the common cases; makes no claim to be exhaustive. TRUST-SPEC T4 is marked partly unenforceable for exactly this reason.",
+  "hosts": [
+    "google-analytics.com", "googletagmanager.com", "analytics.google.com",
+    "segment.io", "segment.com", "mixpanel.com", "amplitude.com",
+    "sentry.io", "bugsnag.com", "rollbar.com", "datadoghq.com",
+    "posthog.com", "heap.io", "fullstory.com", "hotjar.com", "logrocket.com",
+    "plausible.io", "simpleanalytics.com", "matomo.cloud", "clarity.ms",
+    "doubleclick.net", "scorecardresearch.com", "branch.io", "appsflyer.com"
+  ],
+  "inferenceOrigins": ["api.anthropic.com"]
+}

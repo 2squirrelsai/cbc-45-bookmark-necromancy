@@ -1,0 +1,31 @@
+{
+  "_comment": "Policy for tools/verify-mv3.mjs — the portable MV3 conformance checker from chrome-extension-expert phase 9. tools/verify.mjs remains the TRUST-SPEC checker; this one enforces the platform rules underneath it.",
+  "allowPermissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "unlimitedStorage",
+    "sidePanel",
+    "alarms",
+    "offscreen"
+  ],
+  "allowHostPermissions": [],
+  "forbidHosts": [
+    "google-analytics.com",
+    "googletagmanager.com",
+    "segment.io",
+    "mixpanel.com",
+    "amplitude.com",
+    "sentry.io"
+  ],
+  "forbidAutomating": [
+    "claude.ai"
+  ],
+  "requireIcons": true,
+  "waivers": {
+    "_doc": "Per-app permission escalations beyond the base allowlist. Every entry needs a one-sentence justification that would survive Chrome Web Store review against the app's single-purpose declaration.",
+    "45-bookmark-necromancy": {
+      "bookmarks": "Reading the bookmark tree IS the product's single purpose. Warning shown: \"Read and change your bookmarks.\" The extension NEVER calls a write API — enforced by verify.mjs check 14 — and the store listing states this plainly."
+    }
+  }
+}

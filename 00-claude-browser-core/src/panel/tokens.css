@@ -1,0 +1,13 @@
+/* Shared tokens so 28 apps don't each invent a design system. */
+:root {
+  --cbc-bg: #0c0b0a; --cbc-bg2: #141210; --cbc-line: #2a2521;
+  --cbc-ink: #eeeae4; --cbc-ink2: #b0a79f; --cbc-ink3: #8d8279;
+  --cbc-accent: #e08b5f; --cbc-ok: #79c4c9; --cbc-warn: #c9a86c; --cbc-bad: #e0857f;
+  --cbc-radius: 8px; --cbc-gap: 12px;
+  --cbc-font: ui-sans-serif, -apple-system, "Segoe UI", system-ui, sans-serif;
+  --cbc-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+@media (prefers-color-scheme: light) {
+  :root { --cbc-bg:#fbfaf8; --cbc-bg2:#fff; --cbc-line:#e5e0da;
+          --cbc-ink:#1a1714; --cbc-ink2:#5c544c; --cbc-ink3:#8a8078; }
+}

@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Bookmark Necromancy — read your bookmarks back to yourself",
+  "version": "0.1.0",
+  "description": "Finds what's dead, what's duplicated, and what you were trying to learn in 2019. Reads bookmarks; never changes them.",
+  "minimum_chrome_version": "138",
+  "permissions": [
+    "bookmarks",
+    "storage",
+    "unlimitedStorage",
+    "offscreen"
+  ],
+  "optional_host_permissions": [
+    "https://web.archive.org/*",
+    "https://api.anthropic.com/*"
+  ],
+  "background": {
+    "service_worker": "src/sw/sw.js",
+    "type": "module"
+  },
+  "options_page": "src/options/options.html",
+  "action": {
+    "default_title": "Excavate my bookmarks"
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}

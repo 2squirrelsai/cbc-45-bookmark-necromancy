@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "minimum_chrome_version": "138",
+  "permissions": ["activeTab", "scripting", "storage", "sidePanel", "alarms"],
+  "_allowlist": ["activeTab","scripting","storage","unlimitedStorage","sidePanel","alarms"],
+  "optional_host_permissions": ["https://*/*"],
+  "host_permissions": [],
+  "background": { "service_worker": "src/sw/sw.js", "type": "module" },
+  "side_panel": { "default_path": "src/panel/panel.html" },
+  "options_page": "src/options/options.html",
+  "icons": {
+    "16": "icons/16.png", "32": "icons/32.png",
+    "48": "icons/48.png", "128": "icons/128.png"
+  }
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Bookmark Necromancy</title>
+<link rel="stylesheet" href="report.css"></head>
+<body>
+  <header>
+    <h1 id="headline">Excavating…</h1>
+    <p class="hint">This reads your bookmarks. It never changes them, and nothing
+       is uploaded.</p>
+  </header>
+  <section id="counts" class="grid"></section>
+  <section id="eras"><h2>Eras</h2><ul></ul></section>
+  <section id="oldest"><h2>Oldest survivor</h2><p></p></section>
+  <section id="useful"><h2>Still genuinely useful</h2><ul></ul></section>
+  <footer>
+    <button id="liveness" type="button">Check which are dead</button>
+    <button id="stop" type="button" hidden>Stop</button>
+    <button id="export-html" type="button">Save report</button>
+    <button id="export-plan" type="button">Export a cleanup plan</button>
+    <p class="hint">The cleanup plan is a file you import yourself. This extension
+       never edits your bookmarks.</p>
+  </footer>
+  <script type="module" src="report.js"></script>
+</body></html>
